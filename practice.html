@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice • Career Guidance Portal</title>
+  <meta name="description" content="Practice resources for interviews and skills.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .video-grid { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+    @media (min-width: 640px) { .video-grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1024px) { .video-grid { grid-template-columns: 1fr 1fr 1fr; } }
+    .video-wrapper { position: relative; width: 100%; padding-top: 56.25%; overflow: hidden; }
+    .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .quiz-grid { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+    @media (min-width: 640px) { .quiz-grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1024px) { .quiz-grid { grid-template-columns: 1fr 1fr 1fr; } }
+  </style>
+ </head>
+ <body>
+  <header>
+   <div class="container nav" role="navigation" aria-label="Primary">
+    <div class="brand">Career Guidance</div>
+    <ul class="nav-links">
+     <li><a href="index.html">Home</a></li>
+     <li><a href="knowledge.html">Knowledge</a></li>
+     <li><a href="templates.html">Templates</a></li>
+     <li><a href="practice.html" aria-current="page">Practice</a></li>
+     <li><a href="critique.html">Critique</a></li>
+    </ul>
+   </div>
+  </header>
+  <main id="main-content">
+   <section aria-labelledby="mock-interviews">
+    <h2 id="mock-interviews">Mock Interviews and Video Tutorials</h2>
+    <div class="video-grid">
+    </div>
+   </section>
+   <section aria-labelledby="self-assessments">
+    <h2 id="self-assessments">Self-Assessment Quizzes</h2>
+    <div class="quiz-grid">
+    </div>
+   </section>
+  </main>
+  <script src="chatbot/chatbot.js" defer></script>
+ </body>
+</html>

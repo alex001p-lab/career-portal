@@ -1,0 +1,146 @@
+/* Chat widget styles. All classes start with "cg-" so they don't affect the rest of the site. */
+.cg-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 60;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--primary, #1e293b);
+  color: var(--primary-contrast, #fff);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
+  cursor: pointer;
+}
+.cg-toggle:hover { background: var(--primary-hover, #0f172a); }
+
+.cg-chat {
+  position: fixed;
+  right: 20px;
+  bottom: 76px;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  width: min(380px, calc(100vw - 24px));
+  height: min(560px, calc(100vh - 100px));
+  height: min(560px, calc(100dvh - 100px));
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 14px;
+  box-shadow: 0 16px 48px rgba(15, 23, 42, 0.18);
+  overflow: hidden;
+}
+.cg-chat[hidden] { display: none; }
+
+.cg-chat button, .cg-chat input { font-family: inherit; }
+.cg-chat button { cursor: pointer; }
+.cg-chat button:disabled { cursor: wait; opacity: 0.6; }
+.cg-chat button:focus-visible, .cg-toggle:focus-visible, .cg-input:focus-visible {
+  outline: 2px solid var(--accent, #2563eb);
+  outline-offset: 1px;
+}
+
+.cg-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: var(--primary, #1e293b);
+  color: var(--primary-contrast, #fff);
+}
+.cg-head span { display: flex; align-items: center; gap: 8px; }
+.cg-head button { background: none; border: 0; color: inherit; padding: 2px 6px; }
+.cg-clear { font-size: 0.8rem; opacity: 0.85; }
+.cg-close { font-size: 1.4rem; line-height: 1; }
+
+.cg-modes { display: flex; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--border, #e2e8f0); }
+.cg-modes button {
+  flex: 1;
+  padding: 6px 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 8px;
+  background: var(--surface, #fff);
+  color: var(--muted, #475569);
+}
+.cg-modes button[aria-pressed="true"] {
+  background: var(--accent-subtle, rgba(37, 99, 235, 0.08));
+  border-color: var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+}
+
+.cg-body {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--bg, #f8fafc);
+}
+.cg-msg {
+  flex-shrink: 0;
+  max-width: 88%;
+  padding: 9px 12px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.cg-model { align-self: flex-start; background: var(--surface, #fff); border: 1px solid var(--border, #e2e8f0); }
+.cg-user { align-self: flex-end; background: var(--accent, #2563eb); color: #fff; }
+.cg-error { align-self: flex-start; background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
+.cg-typing { color: var(--muted, #475569); font-style: italic; }
+.cg-sources { margin-top: 8px; font-size: 0.78rem; color: var(--muted, #475569); }
+.cg-sources a { display: block; }
+.cg-note {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border, #e2e8f0);
+  font-size: 0.74rem;
+  color: var(--muted, #475569);
+}
+.cg-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.cg-chips button {
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  border: 1px solid var(--border-hover, #cbd5e1);
+  border-radius: 999px;
+  background: var(--surface, #fff);
+  color: var(--text, #0f172a);
+}
+
+.cg-form { display: flex; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--border, #e2e8f0); }
+.cg-input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  font-size: 16px; /* prevents zoom on iOS */
+  border: 1px solid var(--border-hover, #cbd5e1);
+  border-radius: 8px;
+}
+.cg-send {
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--primary, #1e293b);
+  color: var(--primary-contrast, #fff);
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .cg-chat { right: 12px; }
+  .cg-toggle { right: 12px; bottom: 16px; }
+}
+
+@media print {
+  .cg-chat, .cg-toggle { display: none !important; }
+}

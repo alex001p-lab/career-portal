@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Critique • Career Guidance Portal</title>
+  <meta name="description" content="Get feedback on resumes, profiles, and interview responses.">
+  <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+  <header>
+   <div class="container nav" role="navigation" aria-label="Primary">
+    <div class="brand">Career Guidance</div>
+    <ul class="nav-links">
+     <li><a href="index.html">Home</a></li>
+     <li><a href="knowledge.html">Knowledge</a></li>
+     <li><a href="templates.html">Templates</a></li>
+     <li><a href="practice.html">Practice</a></li>
+     <li><a href="critique.html" aria-current="page">Critique</a></li>
+    </ul>
+   </div>
+  </header>
+  <main id="main-content">
+   <article aria-labelledby="credibility">
+    <h2 id="credibility">What Students and Professionals Say</h2>
+    <div class="testimonials"></div>
+   </article>
+   <section aria-labelledby="submit-resume">
+    <h2 id="submit-resume">Submit Your Resume for Critique</h2>
+    <form action="#" method="post" enctype="multipart/form-data">
+     <div class="form-field">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+     </div>
+     <div class="form-field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+     </div>
+     <div class="form-field">
+      <label for="resume">Upload Resume or File</label>
+      <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx,.rtf" required>
+     </div>
+     <button type="submit">Submit for Review</button>
+    </form>
+   </section>
+  </main>
+  <script src="chatbot/chatbot.js" defer></script>
+ </body>
+</html>
