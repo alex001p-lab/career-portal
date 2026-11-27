@@ -114,3 +114,10 @@ New pages must also be added to the lists in `scripts/build-knowledge.js`. See [
 - The chat endpoint has no rate limiting, so public visitors share the API key's quota.
 
 > Never commit your `.env` file or API key.
+
+
+ Team Member Names :
+ Harshit Bijalwan.
+ Maulik Jain.
+ Arnav Tulsian.
+ Siddhi Choudhary.
